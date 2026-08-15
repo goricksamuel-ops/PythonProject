@@ -1,0 +1,40 @@
+﻿Pokemon base stats & type: unchanged
+
+--Removing Trade Evolutions--
+Made POLIWHIRL evolve into POLITOED at level 37
+Made KADABRA evolve into ALAKAZAM at level 37
+Made MACHOKE evolve into MACHAMP at level 37
+Made GRAVELER evolve into GOLEM at level 37
+Made SLOWPOKE evolve into SLOWKING using a WATER STONE
+Made HAUNTER evolve into GENGAR at level 37
+Made ONIX evolve into STEELIX at level 30
+Made SEADRA evolve into KINGDRA at level 40
+Made SCYTHER evolve into SCIZOR at level 30
+Made PORYGON evolve into PORYGON2 at level 30
+Made CLAMPERL evolve into HUNTAIL at level 30
+Made CLAMPERL evolve into GOREBYSS using a WATER STONE
+
+--Custom Starters--
+Set starter 1 to ONIX
+Set starter 2 to LARVITAR
+Set starter 3 to ARON
+
+Move Data: Unchanged.
+
+Pokemon Movesets: Unchanged.
+
+Trainers: Unchanged.
+
+Static Pokemon: Unchanged.
+
+Wild Pokemon: Unchanged.
+
+TM Moves: Unchanged.
+
+Move Tutor Moves: Unchanged.
+
+------------------------------------------------------------------
+Randomization of Emerald (U) completed.
+Time elapsed: 56ms
+RNG Calls: 1
+------------------------------------------------------------------
